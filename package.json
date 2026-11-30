@@ -1,0 +1,21 @@
+{
+  "name": "simplywallst-unwall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tampermonkey userscript that removes blur, sign-up overlays, scroll lock and the hiring banner on simplywall.st",
+  "license": "MIT",
+  "author": "maximunited",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "check:meta": "node scripts/check-metadata.mjs",
+    "test": "node --test test/",
+    "ci": "npm run lint && npm run check:meta && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "eslint": "^9.39.0",
+    "globals": "^16.5.0",
+    "jsdom": "^27.2.0"
+  }
+}

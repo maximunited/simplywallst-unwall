@@ -1,0 +1,63 @@
+name: Bug report
+description: An overlay, blur, scroll lock or banner is back, or the script breaks the page
+title: "[bug] "
+labels:
+  - bug
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Page URL
+      placeholder: https://simplywall.st/stocks/us/media/nasdaq-iq/iqiyi
+    validations:
+      required: true
+  - type: dropdown
+    id: manager
+    attributes:
+      label: Userscript manager
+      options:
+        - Tampermonkey
+        - Violentmonkey
+        - Greasemonkey
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and version
+      placeholder: Chrome 143
+    validations:
+      required: true
+  - type: dropdown
+    id: logged_in
+    attributes:
+      label: Logged in to Simply Wall St?
+      options:
+        - "No"
+        - Yes (free account)
+        - Yes (paid)
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What you see
+      description: Screenshot welcome. Mention other extensions that touch the page (uBlock Origin, Unblur, ...).
+    validations:
+      required: true
+  - type: textarea
+    id: html
+    attributes:
+      label: Outer HTML of the offending element
+      description: Right-click the overlay → Inspect → right-click the node → Copy → Copy outerHTML. Trim long children.
+      render: html
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I searched existing issues for duplicates
+          required: true
+        - label: I'm on the latest script version
+          required: true
