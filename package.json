@@ -9,7 +9,7 @@
   "scripts": {
     "lint": "eslint .",
     "check:meta": "node scripts/check-metadata.mjs",
-    "test": "node --test test/",
+    "test": "node --test",
     "ci": "npm run lint && npm run check:meta && npm test"
   },
   "devDependencies": {
