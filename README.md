@@ -3,6 +3,8 @@
 [![ci](https://github.com/maximunited/simplywallst-unwall/actions/workflows/ci.yml/badge.svg)](https://github.com/maximunited/simplywallst-unwall/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Userscript](https://img.shields.io/badge/userscript-Tampermonkey%20%7C%20Violentmonkey-green)
+[![Greasy Fork](https://img.shields.io/greasyfork/v/608369?label=greasy%20fork)](https://greasyfork.org/en/scripts/608369-simply-wall-st-unwall)
+[![Greasy Fork installs](https://img.shields.io/greasyfork/dt/608369)](https://greasyfork.org/en/scripts/608369-simply-wall-st-unwall)
 
 A userscript that cleans up [simplywall.st](https://simplywall.st/) stock pages when you're not logged in. It removes the blur, the sign-up overlays, the scroll lock and the full-screen "We are hiring" bear.
 
@@ -10,10 +12,10 @@ A userscript that cleans up [simplywall.st](https://simplywall.st/) stock pages 
 
 1. Install a userscript manager: [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/).
 2. **Chrome / Edge (Manifest V3):** open `chrome://extensions`, open the manager's **Details**, and turn on **Allow user scripts**. Userscripts don't run without it.
-3. Click **[Install simplywallst-unwall.user.js](https://raw.githubusercontent.com/maximunited/simplywallst-unwall/main/simplywallst-unwall.user.js)**. The manager opens an install page.
+3. Install from **[Greasy Fork](https://greasyfork.org/en/scripts/608369-simply-wall-st-unwall)**, or straight from GitHub: **[simplywallst-unwall.user.js](https://raw.githubusercontent.com/maximunited/simplywallst-unwall/main/simplywallst-unwall.user.js)**. Either way, the manager opens an install page.
 4. Reload any `simplywall.st/stocks/...` page.
 
-Updates come from this repository through `@updateURL`.
+Installs from GitHub update from this repository through `@updateURL`. Installs from Greasy Fork update from Greasy Fork, which syncs from `main`.
 
 ## What it does
 
